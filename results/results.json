@@ -1,6 +1,6 @@
 {
   "meta": {
-    "timestamp": "2026-11-16T13:18:43+00:00",
+    "timestamp": "2026-11-23T15:37:51+00:00",
     "python": "3.12.16",
     "platform": "Linux x86_64",
     "repeats": 10
@@ -28,20 +28,20 @@
       "version": "0.22.0",
       "benchmarks": {
         "numbers": {
-          "parse_s": 0.005240776,
-          "serialize_s": 0.0027915025
+          "parse_s": 0.0071291745,
+          "serialize_s": 0.003516427
         },
         "structs": {
-          "parse_s": 0.004470773,
-          "serialize_s": 0.0011884145
+          "parse_s": 0.005815987,
+          "serialize_s": 0.0015781005
         },
         "strings": {
-          "parse_s": 0.0022381375,
-          "serialize_s": 0.000242712
+          "parse_s": 0.002628628,
+          "serialize_s": 0.0002910275
         },
         "mixed": {
-          "parse_s": 0.0632391745,
-          "serialize_s": 0.014053102
+          "parse_s": 0.0909195375,
+          "serialize_s": 0.016608402
         }
       },
       "status": "ok"
@@ -54,20 +54,20 @@
       "version": "3.13.0",
       "benchmarks": {
         "numbers": {
-          "parse_s": 0.0044455025,
-          "serialize_s": 0.001248802
+          "parse_s": 0.005767081,
+          "serialize_s": 0.001965818
         },
         "structs": {
-          "parse_s": 0.004395296,
-          "serialize_s": 0.000714085
+          "parse_s": 0.0054526455,
+          "serialize_s": 0.0012108465
         },
         "strings": {
-          "parse_s": 0.0031228675,
-          "serialize_s": 5.88905e-05
+          "parse_s": 0.0034277265,
+          "serialize_s": 0.000103172
         },
         "mixed": {
-          "parse_s": 0.069662481,
-          "serialize_s": 0.008806277
+          "parse_s": 0.100494645,
+          "serialize_s": 0.013617449
         }
       },
       "status": "ok"
@@ -80,20 +80,20 @@
       "version": "1.26",
       "benchmarks": {
         "numbers": {
-          "parse_s": 0.007239664,
-          "serialize_s": 0.015357943
+          "parse_s": 0.009192163,
+          "serialize_s": 0.0233808815
         },
         "structs": {
-          "parse_s": 0.007198096,
-          "serialize_s": 0.0039194185
+          "parse_s": 0.0094266125,
+          "serialize_s": 0.0056228955
         },
         "strings": {
-          "parse_s": 0.005512479,
-          "serialize_s": 0.0020371025
+          "parse_s": 0.0062390775,
+          "serialize_s": 0.002748513
         },
         "mixed": {
-          "parse_s": 0.0977512305,
-          "serialize_s": 0.037877996
+          "parse_s": 0.134963227,
+          "serialize_s": 0.0525915855
         }
       },
       "status": "ok"
@@ -106,20 +106,20 @@
       "version": "4.3.0",
       "benchmarks": {
         "numbers": {
-          "parse_s": 0.009432377,
-          "serialize_s": 0.028584437
+          "parse_s": 0.0125765345,
+          "serialize_s": 0.0462883405
         },
         "structs": {
-          "parse_s": 0.0077684675,
-          "serialize_s": 0.0132847445
+          "parse_s": 0.010346414,
+          "serialize_s": 0.020722057
         },
         "strings": {
-          "parse_s": 0.001956696,
-          "serialize_s": 0.0007823
+          "parse_s": 0.0022510745,
+          "serialize_s": 0.001022876
         },
         "mixed": {
-          "parse_s": 0.097876721,
-          "serialize_s": 0.1443519055
+          "parse_s": 0.150031158,
+          "serialize_s": 0.221728086
         }
       },
       "status": "ok"
@@ -132,20 +132,20 @@
       "version": "py3.12",
       "benchmarks": {
         "numbers": {
-          "parse_s": 0.00879428,
-          "serialize_s": 0.0169106275
+          "parse_s": 0.0115711345,
+          "serialize_s": 0.025152711
         },
         "structs": {
-          "parse_s": 0.007136619,
-          "serialize_s": 0.0070311895
+          "parse_s": 0.0094030215,
+          "serialize_s": 0.0093130135
         },
         "strings": {
-          "parse_s": 0.002014502,
-          "serialize_s": 0.0016135115
+          "parse_s": 0.002344438,
+          "serialize_s": 0.0017960265
         },
         "mixed": {
-          "parse_s": 0.093905566,
-          "serialize_s": 0.0548750565
+          "parse_s": 0.138325206,
+          "serialize_s": 0.072918046
         }
       },
       "status": "ok"
@@ -158,20 +158,20 @@
       "version": "6.1.0",
       "benchmarks": {
         "numbers": {
-          "parse_s": 0.0061537445,
-          "serialize_s": 0.005874696
+          "parse_s": 0.007472003,
+          "serialize_s": 0.0084389045
         },
         "structs": {
-          "parse_s": 0.0060263665,
-          "serialize_s": 0.0042735485
+          "parse_s": 0.0072741795,
+          "serialize_s": 0.0054866235
         },
         "strings": {
-          "parse_s": 0.0020405085,
-          "serialize_s": 0.0026067915
+          "parse_s": 0.0022672295,
+          "serialize_s": 0.002841034
         },
         "mixed": {
-          "parse_s": 0.0622849155,
-          "serialize_s": 0.03462731
+          "parse_s": 0.0940953505,
+          "serialize_s": 0.046010799
         }
       },
       "status": "ok"
