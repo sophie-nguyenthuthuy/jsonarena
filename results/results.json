@@ -1,6 +1,6 @@
 {
   "meta": {
-    "timestamp": "2026-11-23T15:37:51+00:00",
+    "timestamp": "2026-11-30T16:29:58+00:00",
     "python": "3.12.16",
     "platform": "Linux x86_64",
     "repeats": 10
@@ -25,23 +25,23 @@
       "repo": "https://github.com/jcrist/msgspec",
       "language": "C",
       "baseline": false,
-      "version": "0.22.0",
+      "version": "0.23.0",
       "benchmarks": {
         "numbers": {
-          "parse_s": 0.0071291745,
-          "serialize_s": 0.003516427
+          "parse_s": 0.006692325,
+          "serialize_s": 0.003487423
         },
         "structs": {
-          "parse_s": 0.005815987,
-          "serialize_s": 0.0015781005
+          "parse_s": 0.0058211565,
+          "serialize_s": 0.001590551
         },
         "strings": {
-          "parse_s": 0.002628628,
-          "serialize_s": 0.0002910275
+          "parse_s": 0.002612027,
+          "serialize_s": 0.00029229
         },
         "mixed": {
-          "parse_s": 0.0909195375,
-          "serialize_s": 0.016608402
+          "parse_s": 0.088956996,
+          "serialize_s": 0.016168174
         }
       },
       "status": "ok"
@@ -54,20 +54,20 @@
       "version": "3.13.0",
       "benchmarks": {
         "numbers": {
-          "parse_s": 0.005767081,
-          "serialize_s": 0.001965818
+          "parse_s": 0.0055592835,
+          "serialize_s": 0.001961774
         },
         "structs": {
-          "parse_s": 0.0054526455,
-          "serialize_s": 0.0012108465
+          "parse_s": 0.0054561705,
+          "serialize_s": 0.0012123495
         },
         "strings": {
-          "parse_s": 0.0034277265,
-          "serialize_s": 0.000103172
+          "parse_s": 0.0034302055,
+          "serialize_s": 9.88005e-05
         },
         "mixed": {
-          "parse_s": 0.100494645,
-          "serialize_s": 0.013617449
+          "parse_s": 0.09874762,
+          "serialize_s": 0.0134740735
         }
       },
       "status": "ok"
@@ -80,20 +80,20 @@
       "version": "1.26",
       "benchmarks": {
         "numbers": {
-          "parse_s": 0.009192163,
-          "serialize_s": 0.0233808815
+          "parse_s": 0.009189446,
+          "serialize_s": 0.023026242
         },
         "structs": {
-          "parse_s": 0.0094266125,
-          "serialize_s": 0.0056228955
+          "parse_s": 0.0093458805,
+          "serialize_s": 0.006108187
         },
         "strings": {
-          "parse_s": 0.0062390775,
-          "serialize_s": 0.002748513
+          "parse_s": 0.006300423,
+          "serialize_s": 0.0027319875
         },
         "mixed": {
-          "parse_s": 0.134963227,
-          "serialize_s": 0.0525915855
+          "parse_s": 0.1352216965,
+          "serialize_s": 0.0524315805
         }
       },
       "status": "ok"
@@ -106,20 +106,20 @@
       "version": "4.3.0",
       "benchmarks": {
         "numbers": {
-          "parse_s": 0.0125765345,
-          "serialize_s": 0.0462883405
+          "parse_s": 0.0124535,
+          "serialize_s": 0.043368692
         },
         "structs": {
-          "parse_s": 0.010346414,
-          "serialize_s": 0.020722057
+          "parse_s": 0.010226116,
+          "serialize_s": 0.0198456205
         },
         "strings": {
-          "parse_s": 0.0022510745,
-          "serialize_s": 0.001022876
+          "parse_s": 0.0022442855,
+          "serialize_s": 0.0010110665
         },
         "mixed": {
-          "parse_s": 0.150031158,
-          "serialize_s": 0.221728086
+          "parse_s": 0.1352589285,
+          "serialize_s": 0.2106054565
         }
       },
       "status": "ok"
@@ -132,20 +132,20 @@
       "version": "py3.12",
       "benchmarks": {
         "numbers": {
-          "parse_s": 0.0115711345,
-          "serialize_s": 0.025152711
+          "parse_s": 0.0114868645,
+          "serialize_s": 0.0247989405
         },
         "structs": {
-          "parse_s": 0.0094030215,
-          "serialize_s": 0.0093130135
+          "parse_s": 0.009177111,
+          "serialize_s": 0.009313027
         },
         "strings": {
-          "parse_s": 0.002344438,
-          "serialize_s": 0.0017960265
+          "parse_s": 0.0023359875,
+          "serialize_s": 0.001794394
         },
         "mixed": {
-          "parse_s": 0.138325206,
-          "serialize_s": 0.072918046
+          "parse_s": 0.128234891,
+          "serialize_s": 0.0741102425
         }
       },
       "status": "ok"
@@ -158,20 +158,20 @@
       "version": "6.1.0",
       "benchmarks": {
         "numbers": {
-          "parse_s": 0.007472003,
-          "serialize_s": 0.0084389045
+          "parse_s": 0.0073418645,
+          "serialize_s": 0.0083258855
         },
         "structs": {
-          "parse_s": 0.0072741795,
-          "serialize_s": 0.0054866235
+          "parse_s": 0.0072050175,
+          "serialize_s": 0.0054468015
         },
         "strings": {
-          "parse_s": 0.0022672295,
-          "serialize_s": 0.002841034
+          "parse_s": 0.0022548045,
+          "serialize_s": 0.0028088565
         },
         "mixed": {
-          "parse_s": 0.0940953505,
-          "serialize_s": 0.046010799
+          "parse_s": 0.087576601,
+          "serialize_s": 0.045425774
         }
       },
       "status": "ok"
