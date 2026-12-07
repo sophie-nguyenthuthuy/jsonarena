@@ -1,6 +1,6 @@
 # Full results
 
-Python 3.12.16 · Linux x86_64 · 2026-11-30T16:29:58+00:00 · median of 10 runs
+Python 3.12.16 · Linux x86_64 · 2026-12-07T16:36:18+00:00 · median of 10 runs
 
 ## Datasets
 
@@ -15,23 +15,23 @@ Python 3.12.16 · Linux x86_64 · 2026-11-30T16:29:58+00:00 · median of 10 runs
 
 | Library | numbers | structs | strings | mixed |
 |---------|---:|---:|---:|---:|
-| msgspec | 6.69 | 5.82 | 2.61 | 88.96 |
-| orjson | 5.56 | 5.46 | 3.43 | 98.75 |
-| python-rapidjson | 9.19 | 9.35 | 6.30 | 135.22 |
-| simplejson | 12.45 | 10.23 | 2.24 | 135.26 |
-| json (stdlib) | 11.49 | 9.18 | 2.34 | 128.23 |
-| ujson | 7.34 | 7.21 | 2.25 | 87.58 |
+| msgspec | 7.19 | 6.01 | 2.65 | 93.57 |
+| orjson | 5.49 | 5.51 | 3.45 | 102.94 |
+| python-rapidjson | 9.28 | 9.42 | 6.43 | 138.90 |
+| simplejson | 12.66 | 10.40 | 2.25 | 140.91 |
+| json (stdlib) | 11.62 | 9.27 | 2.54 | 136.09 |
+| ujson | 7.51 | 7.24 | 2.32 | 92.37 |
 
 ## Serialize (ms, lower is better)
 
 | Library | numbers | structs | strings | mixed |
 |---------|---:|---:|---:|---:|
-| msgspec | 3.49 | 1.59 | 0.29 | 16.17 |
-| orjson | 1.96 | 1.21 | 0.10 | 13.47 |
-| python-rapidjson | 23.03 | 6.11 | 2.73 | 52.43 |
-| simplejson | 43.37 | 19.85 | 1.01 | 210.61 |
-| json (stdlib) | 24.80 | 9.31 | 1.79 | 74.11 |
-| ujson | 8.33 | 5.45 | 2.81 | 45.43 |
+| msgspec | 3.59 | 1.59 | 0.30 | 16.50 |
+| orjson | 1.97 | 1.22 | 0.11 | 13.79 |
+| python-rapidjson | 23.24 | 5.78 | 2.74 | 53.33 |
+| simplejson | 45.30 | 20.38 | 1.01 | 225.81 |
+| json (stdlib) | 25.09 | 9.43 | 1.80 | 72.68 |
+| ujson | 8.43 | 5.47 | 3.14 | 45.94 |
 
 ## Excluded
 

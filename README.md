@@ -7,14 +7,14 @@
 <!-- LEADERBOARD:START -->
 | Rank | Library | Version | Lang | Parse | Serialize | Overall |
 |-----:|---------|---------|------|------:|----------:|--------:|
-| 🥇 | [orjson](https://github.com/ijl/orjson) | 3.13.0 | Rust | 1.32× | 9.92× | **3.62×** |
-| 🥈 | [msgspec](https://github.com/jcrist/msgspec) | 0.23.0 | C | 1.37× | 5.85× | **2.83×** |
-| 🥉 | [ujson](https://github.com/ultrajson/ultrajson) | 6.1.0 | C | 1.32× | 1.52× | **1.41×** |
+| 🥇 | [orjson](https://github.com/ijl/orjson) | 3.13.0 | Rust | 1.36× | 9.69× | **3.64×** |
+| 🥈 | [msgspec](https://github.com/jcrist/msgspec) | 0.23.0 | C | 1.37× | 5.77× | **2.81×** |
+| 🥉 | [ujson](https://github.com/ultrajson/ultrajson) | 6.1.0 | C | 1.34× | 1.47× | **1.40×** |
 | 4 | [json (stdlib)](https://github.com/python/cpython) | py3.12 | C | 1.00× | 1.00× | **1.00×** |
-| 5 | [python-rapidjson](https://github.com/python-rapidjson/python-rapidjson) | 1.26 | C++ | 0.81× | 1.11× | **0.95×** |
-| 6 | [simplejson](https://github.com/simplejson/simplejson) | 4.3.0 | C | 0.95× | 0.64× | **0.78×** |
+| 5 | [python-rapidjson](https://github.com/python-rapidjson/python-rapidjson) | 1.26 | C++ | 0.83× | 1.12× | **0.96×** |
+| 6 | [simplejson](https://github.com/simplejson/simplejson) | 4.3.0 | C | 0.97× | 0.62× | **0.78×** |
 
-*Speed relative to the stdlib baseline (higher is better), geometric mean over 4 datasets. Python 3.12.16, Linux x86_64, 2026-11-30T16:29:58+00:00. Full numbers in [RESULTS.md](RESULTS.md).*
+*Speed relative to the stdlib baseline (higher is better), geometric mean over 4 datasets. Python 3.12.16, Linux x86_64, 2026-12-07T16:36:18+00:00. Full numbers in [RESULTS.md](RESULTS.md).*
 <!-- LEADERBOARD:END -->
 
 ## How it works
